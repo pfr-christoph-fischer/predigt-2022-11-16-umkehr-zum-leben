@@ -9,9 +9,9 @@ series: Ende des Kirchenjahrs 2022
 summary: "Niemand beschäftigt sich gerne mit den eigenen Fehlern. Die sind uns sowieso schon zur Genüge bewusst. Buße, heißt das nicht, sich schuldig fühlen und dem richtenden Gott begegnen? Nein! Buße heißt Umkehr zum gnädigen Gott, weg von dem Anspruch, selbst genug zu tun und hin zur Vergebung und zur Freude!"
 source: pfarrplaner
 source_id: "324@www.pfarrplaner.de"
-cover: cover.jpg
+cover: umkehr-zum-leben.jpg
 cover_alt: "Titelbild zur Predigt \"Umkehr zum Leben\"."
-audio: audio.mp3
+audio: umkehr-zum-leben.mp3
 audio_duration: "11:11"
 legacy_id: 324
 events:
